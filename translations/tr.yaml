@@ -1,0 +1,25 @@
+configuration:
+  log_level:
+    name: Günlük düzeyi
+    description: Eklentinin günlüğüne hangi düzeyde iletilerin yazılacağını belirler.
+  probe_key:
+    name: Probun açık SSH anahtarı
+    description: >-
+      Prob anahtarlarını oluşturduğunda bu alan otomatik olarak doldurulur.
+      Anahtarı kopyalayıp https://atlas.ripe.net/apply/swprobe/ adresindeki
+      kayıt formuna yapıştırın.
+  telnetd_port:
+    name: Telnetd bağlantı noktası
+    description: >-
+      Telnetd hizmetinin kullandığı TCP bağlantı noktasıdır. Ana sistemde
+      2023 numaralı bağlantı noktası zaten kullanılıyorsa bu değeri değiştirin.
+  http_post_port:
+    name: HTTP POST bağlantı noktası
+    description: >-
+      httppost hizmetinin kullandığı TCP bağlantı noktasıdır. Ana sistemde
+      8080 numaralı bağlantı noktası zaten kullanılıyorsa bu değeri değiştirin.
+  rxtxrpt:
+    name: Ağ arayüzü trafik istatistikleri
+    description: >-
+      Ağ arayüzünün trafik istatistiklerini RIPE Atlas ölçüm sonuçları
+      olarak gönderir.
